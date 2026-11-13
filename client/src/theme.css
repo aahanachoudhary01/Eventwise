@@ -1,0 +1,61 @@
+:root {
+  --background: #fff8f6;
+  --foreground: #3b2a2e;
+  --card: #ffffff;
+  --card-foreground: #3b2a2e;
+  --popover: #ffffff;
+  --popover-foreground: #3b2a2e;
+  --primary: #a8505f;
+  --primary-foreground: #ffffff;
+  --secondary: #f6e3e3;
+  --secondary-foreground: #6b2f3a;
+  --muted: #faeeec;
+  --muted-foreground: #8a7075;
+  --accent: #f6e3e3;
+  --accent-foreground: #6b2f3a;
+  --destructive: #8e2f45;
+  --border: #ebd8d8;
+  --input: #ebd8d8;
+  --ring: #a8505f;
+  --radius: 0.875rem;
+
+  --gold: #c9a66b;
+  --success: #6f8f72;
+  --warning: #c9983f;
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+h1, h2, h3, h4 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  letter-spacing: -0.01em;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-gold: var(--gold);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+}
+
+input:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0 1000px #fff8f6 inset;
+  -webkit-text-fill-color: #3b2a2e;
+}
